@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternfall Wardens — turn-based tactics</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand"><span id="brand-lantern">✦</span> LANTERNFALL WARDENS</div>
+    <div id="objective-banner">Objective: defeat the tide-wraiths</div>
+    <div id="round-banner">Round 1 · Tide rising</div>
+  </header>
+  <div id="turn-ribbon" aria-label="Turn order"></div>
+  <main id="stage">
+    <section id="board-wrap">
+      <canvas id="board" width="768" height="558"></canvas>
+      <div id="hint-bar">Click a blue tile to move · click a red enemy to strike · Tab next warden · 1–4 abilities · Space wait · H help</div>
+      <div id="overlay"></div>
+    </section>
+    <aside id="side-panel">
+      <div id="unit-card"></div>
+      <div id="action-bar"></div>
+      <div id="forecast-card"></div>
+      <div id="battle-log"></div>
+    </aside>
+  </main>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
